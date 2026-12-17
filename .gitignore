@@ -65,6 +65,12 @@ web.config
 *.token
 *.url
 *.zip
+*.dll
+*.htm
+*.html
+*.exe
+*.mp4
 
 #include
 !app.config
+!V5/JOP-DFX-DFX2/lanmode/MOD_Install.bat
