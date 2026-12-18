@@ -32,6 +32,12 @@ The NovaHQ Heartbeat DLL is a proxy DLL that provides alternate lobby functional
 - **Delta Force: Xtreme** (V1.7.1.9, NovaLogic Digital Patch)
 - **Delta Force: Xtreme 2** (V1.7.5.7, Retail CD-ROM, NovaLogic Digital and Steam)
 
+# Latest Releases
+
+DF1, DF2, LW, TFD, BHD: [v1.1.0](https://github.com/Novahq-net/NHQHeartbeatDll/releases/tag/1.1.0)
+
+JOP, DFX, DFX2: [v2.2.1](https://github.com/Novahq-net/NHQHeartbeatDll/releases/tag/2.2.1)
+
 ## Game-specific readmes
 
 - [Delta Force 1](./V2/README.md) & [Delta Force 2](./V2/README.md)
