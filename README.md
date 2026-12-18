@@ -123,3 +123,30 @@ All supported games use the same configuration file, `NHQHeartbeat.ini`. Each ga
 
 I want to give a HUGE shoutout to biggy/taylorfinnell from the [OpenNova](https://github.com/opennova-net) project. Their knowledge of the game is surpassed by no one, and their repo and projects were a huge help in making this possible. I also want to thank [BadgerLove](https://github.com/BadgerLove) for their contributions to the games and community with several patches that improved stability, networking, and the overall gameplay experience. Thanks also to [DUZ](https://github.com/duz1ht) for their valuable input, testing, and commitment to the NovaLogic community.
 
+## Videos (Click to Watch)
+
+### Delta Force 1 Smooth AI
+
+[![Watch the Delta Force 1 Smooth AI video](V2/images/DF1-SmoothAi.gif)](https://streamable.com/9ewgff)
+
+### Delta Force 1 Menu with Gameplay
+[![Watch the Delta Force 1 video](V2/images/DF1.png)](https://streamable.com/bt6dc4)
+
+### Delta Force 2 Smooth AI
+
+[![Watch the Delta Force 2 Smooth AI video](V2/images/DF2-SmoothAi.gif)](https://streamable.com/c5tiys)
+
+### Delta Force 2 Menu with Gameplay
+[![Watch the Delta Force 2 video](V2/images/DF2.png)](https://streamable.com/kqk0ts)
+
+### Delta Force: Land Warrior / Task Force Dagger Terrain Ultra Mode
+[![Watch the Delta Force: Land Warrior Terrain Ultra Mode video](V3/images/LW.terrain.gif)](https://streamable.com/9ifwjf)
+
+### Delta Force: Land Warrior Menu with Gameplay
+[![Watch the Delta Force: Land Warrior video](V3/images/LW.png)](https://streamable.com/og48ig)
+
+### Delta Force: Task Force Dagger Menu with Gameplay
+[![Watch the Delta Force: Task Force Dagger video](V3/images/TFD.png)](https://streamable.com/29nthl)
+
+### Delta Force: Black Hawk Down Menu with Gameplay
+[![Watch the Delta Force: Black Hawk Down video](V4/images/BHD.png)](https://streamable.com/qw1bya)
