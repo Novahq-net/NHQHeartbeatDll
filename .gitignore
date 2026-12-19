@@ -23,6 +23,8 @@ web.config
 *- [Cc]opy*
 /*Test.php
 *secrets.h
+INSTALL.txt
+README.txt
 
 # Wildcards
 *.7z
@@ -74,3 +76,4 @@ web.config
 #include
 !app.config
 !V5/JOP-DFX-DFX2/lanmode/MOD_Install.bat
+!V5/JOP_DFX_DFX2/lanmode/MOD_Install.bat
